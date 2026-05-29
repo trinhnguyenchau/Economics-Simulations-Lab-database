@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Georgia, Cambria, serif;
+    background-color: #0f1117;
+    color: #e8e6df;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-gray-900 border border-gray-700 rounded-xl p-4;
+  }
+
+  .section-label {
+    @apply text-xs tracking-widest uppercase text-gray-500 mb-2 font-sans;
+  }
+
+  .metric-card {
+    @apply bg-gray-800 rounded-lg p-3;
+  }
+
+  .metric-label {
+    @apply text-xs text-gray-500 mb-1;
+  }
+
+  .metric-value {
+    @apply text-xl font-medium font-mono;
+  }
+
+  .cost-table {
+    @apply w-full border-collapse text-xs font-mono;
+  }
+
+  .cost-table th {
+    @apply text-right text-gray-500 pb-1 border-b border-gray-700 font-sans text-xs;
+  }
+
+  .cost-table th:first-child {
+    @apply text-center;
+  }
+
+  .cost-table td {
+    @apply text-right py-1 px-1;
+  }
+
+  .cost-table td:first-child {
+    @apply text-center font-medium;
+  }
+
+  .cost-table tr:hover td {
+    @apply bg-gray-800;
+  }
+
+  .cost-table tr.row-optimal td {
+    @apply bg-emerald-950;
+  }
+
+  .cost-table tr.row-selected td {
+    @apply bg-amber-950;
+  }
+
+  .cost-table tr.row-optimal.row-selected td {
+    @apply bg-emerald-900;
+  }
+
+  .btn-primary {
+    @apply w-full bg-white text-gray-900 rounded-lg py-2.5 text-sm tracking-wide cursor-pointer border-0 font-serif transition-opacity hover:opacity-85;
+  }
+
+  .btn-secondary {
+    @apply w-full bg-transparent text-gray-300 border border-gray-600 rounded-lg py-2 text-xs cursor-pointer font-serif mt-2 hover:bg-gray-800 transition-colors;
+  }
+
+  .feedback-box {
+    @apply rounded-lg p-3 text-xs leading-relaxed;
+  }
+
+  .feedback-good {
+    @apply bg-emerald-950 border border-emerald-800;
+  }
+
+  .feedback-bad {
+    @apply bg-red-950 border border-red-800;
+  }
+
+  .feedback-ok {
+    @apply bg-amber-950 border border-amber-800;
+  }
+
+  .story-box {
+    @apply bg-gray-800 rounded-lg p-3 text-xs leading-relaxed text-gray-400 border-l-2 border-gray-400 mb-4;
+  }
+
+  .tag {
+    @apply inline-block text-xs px-2 py-0.5 rounded-full mr-1;
+  }
+
+  .tag-mr {
+    @apply bg-emerald-950 text-emerald-400;
+  }
+
+  .tag-mc {
+    @apply bg-red-950 text-red-400;
+  }
+
+  .tag-opt {
+    @apply bg-indigo-950 text-indigo-400;
+  }
+}
